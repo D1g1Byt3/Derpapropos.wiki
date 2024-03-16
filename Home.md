@@ -1,1 +1,1 @@
-Welcome to the Derpapropos wik
+Welcome to the Derpapropos wiki
